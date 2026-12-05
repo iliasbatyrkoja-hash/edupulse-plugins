@@ -1,0 +1,14 @@
+{
+  "name": "edupulse-plugins",
+  "description": "Claude Code skills for designing EDUPULSE learning-platform interfaces in Figma.",
+  "owner": {
+    "name": "YOUR_GITHUB_USERNAME"
+  },
+  "plugins": [
+    {
+      "name": "edupulse",
+      "source": "./plugins/edupulse",
+      "description": "EDUPULSE design-system skill: Figma components, tokens, product flows, and UI consistency rules."
+    }
+  ]
+}
