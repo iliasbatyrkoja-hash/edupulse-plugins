@@ -29,10 +29,10 @@ edupulse-plugins/
 
 ## Install from a GitHub marketplace
 
-Replace `YOUR_GITHUB_USERNAME` with your GitHub username, push this folder to a repository named `edupulse-plugins`, then run in Claude Code:
+Replace `iliasbatyrkoja-hash` with your GitHub username, push this folder to a repository named `edupulse-plugins`, then run in Claude Code:
 
 ```text
-/plugin marketplace add YOUR_GITHUB_USERNAME/edupulse-plugins
+/plugin marketplace add iliasbatyrkoja-hash/edupulse-plugins
 /plugin install edupulse@edupulse-plugins
 ```
 
